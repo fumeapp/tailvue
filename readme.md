@@ -55,6 +55,7 @@ $modal.show({
 ```
 
 - 🎪 Interactive playground! - just run `yarn; yarn dev`
+  Development builds require Node.js 20.19.x or Node.js 22.12 and newer.
 <p align="center">
   <img src="https://raw.githubusercontent.com/fumeapp/tailvue/main/media/playground.png" alt="playground">
 </p>
